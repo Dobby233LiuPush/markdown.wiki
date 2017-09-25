@@ -1,20 +1,21 @@
 Welcome to the wiki!
 
-_file_
+# _files notes by dobby233Liu_
 
-# gist/\*: 
-Example: gist/USERNAME/MAIN FILE NAME AND AKA/                                         
+## gist/\*: 
+Example: gist/USERNAME/MAIN FILE NAME AND AKA/  
+                                       
 inside example: file/ANYTHING IN DIS GIST   
 
 cmt\*/A GIST COMMENT IT USING MARKDOWN FORMAT  
 
 README: SOME NOTE
 
-# pvpin/\*, things.nobin
+## pvpin/\*, things.nobin
 
-private things by @Dobby233Liu
+things by @Dobby233Liu
 
-# image/\*
+## image/\*
 
 u can put somethings like markdowns and images
 
